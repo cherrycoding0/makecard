@@ -192,7 +192,7 @@ function saveDivAsJpg(fileName) {
 function shareOnTwitter() {
   const shareUrl = "https://twitter.com/intent/tweet";
   const text = `🤍좋아하는 CP 모음 취향표 공개🤍\n\n#취향표\n#취향표메이커\n`;
-  const url = `http://makecard.store/favorite${pageNum}.php`;
+  const url = `https://makecard.store/favorite${pageNum}.html`;
   const fullUrl = `${shareUrl}?text=${encodeURIComponent(
     text
   )}&url=${encodeURIComponent(url)}`;
