@@ -1,0 +1,52 @@
+.toggle-radio {
+  display: initial !important;
+}
+
+#newTextImgCanvas {
+  margin-bottom: 15px;
+}
+
+.col-3 {
+  font-size: 13px;
+  padding: 5px !important;
+}
+.col-3 label {
+  margin: 0;
+  font-size: 12px;
+  cursor: pointer;
+}
+.col-3 label.label-file {
+  width: 80px;
+  height: 80px;
+  font-size: 0;
+}
+
+#photo-container .col-3 {
+  align-items: center;
+}
+
+.col-3 .toggle-radio {
+  display: none !important; /* Hide radio buttons */
+}
+
+.col-3 ul {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: center;
+}
+
+.col-3 ul li {
+  border: 1px solid #ddd;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  padding: 2px;
+  color: #666;
+}
+
+.col-3 ul li.selected {
+  border: 1px solid #333;
+  background-color: #333;
+  color: #fff;
+}
